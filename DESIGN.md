@@ -10,3 +10,7 @@ A referência é o mídia kit enviado pela Lari. A abertura combina o retrato re
 ## Skills do projeto
 
 As quatro fontes em .agents/sources estão fixadas por commit. Depois de clonar, execute `git submodule update --init`. As skills ficam disponíveis em .agents/skills, incluindo as 24 da coleção design-taste.
+
+## Capa e miolo
+
+A capa compõe manchete e retrato em planos sobrepostos no celular. O sumário usa fundo de papel rosa e títulos expansíveis. Cada depoimento tem nome, contexto e acesso ao print integral. A oferta final usa um bloco de preço delimitado por fios gráficos. A referência de marca define a cor, o retrato e o acabamento látex dos botões.
