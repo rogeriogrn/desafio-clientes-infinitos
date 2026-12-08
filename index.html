@@ -1,46 +1,190 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Desafio Clientes Infinitos 2.0 | Lari Beauty</title>
-<meta name="description" content="Monte o Perfil da sua Empresa no Google com a Lari. Curso para profissionais da beleza, em 7 aulas e 8 vídeos. Pagamento único de R$ 27,99.">
-<style>
-@font-face{font-family:Bodoni;src:url(assets/bodoni.ttf) format("truetype");font-weight:800;font-display:swap}
-:root{--black:#0c080b;--pink:#fa88cb;--paper:#fff2f6;--light:#f7d9e6;--plum:#48122f;--line:#76405b;--edge:clamp(18px,5vw,76px);color-scheme:dark}
-*{box-sizing:border-box}body{margin:0;background:var(--black);color:var(--paper);font:17px/1.52 Arial,sans-serif}a{color:inherit}button,summary{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-.frame{max-width:1380px;margin:auto;padding-inline:var(--edge)}h1,h2,h3,p,figure{margin:0}.display{font-family:Bodoni,Georgia,serif;font-weight:800;line-height:.91;letter-spacing:-.06em}.script{font:italic 1em/1 Georgia,serif;letter-spacing:-.055em}.label{font:700 .76rem/1.4 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase}
-header{border-bottom:1px solid var(--line)}header .frame,footer .frame{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:13px}.brand{text-decoration:none;line-height:.95;font:italic bold 29px/.95 Georgia,serif;color:var(--pink);letter-spacing:-.08em}.brand span{display:block;font:700 9px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:.44em;margin-left:4px;color:var(--paper)}header nav{display:flex;gap:22px;font-size:.875rem}header nav a{padding:11px 0;text-underline-offset:5px}
-.cover{padding-block:clamp(22px,4vw,54px) 0}.spread{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);isolation:isolate;align-items:center;position:relative}.cover-copy{position:relative;z-index:1}.cover h1{color:var(--pink);font-size:clamp(68px,8.9vw,134px);text-transform:uppercase}.cover h1 strong{font:inherit;display:block}.cover h1 .script{display:block;font-size:.51em;text-transform:none;color:var(--paper);margin:0 0 .18em .07em}.version{display:inline-block;border:1px solid var(--pink);border-radius:50%;padding:.13em .35em;font:italic .5em Georgia,serif;vertical-align:top;letter-spacing:-.06em;transform:rotate(-12deg);margin:.06em 0 0 -.12em}
-.photo{position:relative;margin:0 2.5% 0 5%;background:#200c19;transform:rotate(2deg);border:1px solid #b56b92;box-shadow:9px 9px 0 var(--plum)}.photo img{display:block;width:100%;height:clamp(330px,37vw,528px);object-fit:cover;object-position:87% center}.photo figcaption{position:absolute;bottom:12px;right:14px;border:1px solid #ffbde1;background:#170b14;color:#fff;padding:.25em .75em;font:italic 19px Georgia;transform:rotate(-4deg)}
-.cover-foot{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:32px;margin-top:clamp(30px,4vw,60px);padding-block:22px 28px;border-top:1px solid var(--line)}.cover-foot p{max-width:53ch}.cover-foot .buy{justify-self:end}.buy{display:inline-flex;min-height:52px;padding:13px 25px;align-items:center;justify-content:center;gap:16px;border:1px solid #ffbfe1;border-radius:100px;color:#33091f;font-weight:bold;text-align:center;text-decoration:none;background:linear-gradient(176deg,#fff1fa,#ffbbdf 23%,#ff86c6 44%,#e75aa1 49%,#ff9ed0 58%,#ffc6e2 84%,#f17db8);box-shadow:inset 0 2px 2px #fffd,inset 0 -2px 4px #a7185c77,0 3px 0 #942957}.buy:hover{filter:brightness(1.06)}.buy:active{transform:translateY(2px)}.buy span{font-size:1.3em}
-.syllabus{background:#f6b0d6;color:#311022;position:relative;border-top:7px solid #d36da9}.syllabus .frame{display:grid;grid-template-columns: .85fr 1.15fr;gap:8%;padding-block:clamp(48px,7vw,100px)}.syllabus h2,.voices h2,.offer h2{font-size:clamp(44px,6.4vw,93px)}.syllabus h2 .script,.offer h2 .script{display:block;font-size:.8em}.syllabus h2{margin:.28em 0}.syllabus .desc{max-width:31ch}.lessons{list-style:none;counter-reset:lesson;padding:0;margin:0;border-top:2px solid currentColor}.lessons li{counter-increment:lesson;border-bottom:1px solid #995277}.lessons summary{list-style:none;display:grid;grid-template-columns:28px 1fr 28px;gap:10px;align-items:baseline;padding:16px 0;font-weight:bold}.lessons summary::-webkit-details-marker{display:none}.lessons summary:before{content:counter(lesson,decimal-leading-zero);font:italic 18px Georgia}.lessons summary:after{content:"+";font-size:22px;text-align:center}.lessons details[open] summary:after{content:"−"}.lessons details p{padding:0 28px 16px 38px}
-.voices .frame{padding-block:clamp(50px,7vw,100px)}.voices-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.voices h2{color:var(--pink)}.voices h2 .script{display:block;color:var(--paper);font-size:.42em;line-height:1.22;margin:.25em 0 0}.controls{display:flex;align-items:center;gap:9px}.controls button,.close{color:var(--paper);background:var(--black);border:1px solid #ae668c;border-radius:50%;width:46px;height:46px;font-size:22px}.controls button:disabled{opacity:.4;cursor:default}.controls output{white-space:nowrap;font-size:14px}
-.film{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:#b95991 #25121e;overscroll-behavior-x:contain;padding-bottom:12px}.story{flex:0 0 82%;min-width:0;scroll-snap-align:start;background:#351127;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:14px;padding:clamp(20px,4vw,52px)}.story:nth-child(2){background:#511e3c}.story h3{font:italic clamp(36px,5vw,70px)/1 Georgia;color:var(--pink);margin-bottom:.3em}.story p{max-width:23ch}.zoom{background:none;color:var(--paper);border:0;text-align:center;padding:4px}.zoom img{display:block;margin:auto;width:auto;max-width:100%;height:auto;max-height:360px}.zoom span{display:block;margin-top:9px;text-decoration:underline;text-underline-offset:4px;font-size:14px}.film:after{content:"";flex:0 0 max(0px,calc(18% - 32px))}
-dialog{position:fixed;inset:0;border:0;padding:0;width:min(92vw,640px);max-height:92dvh;background:var(--black);color:white}dialog::backdrop{background:#100810e8}dialog header{position:sticky;top:0;background:var(--black);display:flex;align-items:center;justify-content:space-between;padding:6px 12px}.enlarged{display:block;width:100%;height:auto}
-.offer{background:var(--light);color:#381127}.offer .frame{padding-block:clamp(40px,6vw,84px);display:grid;grid-template-columns:1fr .8fr;gap:9%;align-items:center}.offer h2{margin-top:12px}.offerbox{border-block:2px solid var(--plum);padding:20px 0;display:grid;justify-items:start;gap:10px}.offerbox strong{font:800 clamp(48px,6vw,82px)/1 Bodoni,Georgia;letter-spacing:-.07em}.offerbox p{font-size:16px}.offerbox .buy{margin-top:7px}footer{font-size:14px;color:#f3bfdc}footer a{text-underline-offset:4px}
-@media(max-width:770px){header nav{gap:15px}.spread{grid-template-columns:1fr .7fr;align-items:end}.cover h1{font-size:clamp(44px,8.5vw,71px)}.photo img{height:clamp(190px,37vw,315px)}.photo figcaption{font-size:14px;bottom:7px;right:6px}.cover-foot{grid-template-columns:1fr;gap:13px}.cover-foot .buy{justify-self:start}.syllabus .frame,.offer .frame{grid-template-columns:1fr;gap:26px}.syllabus .desc{max-width:42ch}.story{flex-basis:86%;grid-template-columns:1fr 1fr;padding:18px}.voices-head{align-items:start;flex-direction:column}.film:after{flex-basis:max(0px,calc(14% - 32px))}.zoom img{max-height:290px}}
-@media(max-width:500px){header nav a:last-child{display:none}.spread{grid-template-columns:1fr}.photo{grid-area:1/1;height:235px;width:72%;margin:0 3% 0 auto}.photo img{height:100%;object-position:84% center}.cover-copy{grid-area:2/1;margin-top:-48px;pointer-events:none}.cover h1{font-size:clamp(57px,16.5vw,84px);text-shadow:1px 2px 0 #120811}.cover h1 .script{font-size:.52em;margin-bottom:.1em}.photo figcaption{top:7px;bottom:auto}.cover-foot{margin-top:17px;padding-block:15px 25px}.cover-foot .buy{width:100%}.story{grid-template-columns:1fr;gap:12px}.story h3{font-size:35px}.story p{font-size:15px;max-width:32ch}.zoom img{max-height:290px}.offerbox .buy{width:100%}.controls{align-self:end}.voices-head{gap:12px}.syllabus h2,.offer h2{font-size:clamp(50px,13vw,65px)}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Monte com a Lari o Perfil da sua Empresa no Google, do cadastro às fotos do seu trabalho. Desafio Clientes Infinitos 2.0, em 7 aulas e 8 vídeos.">
+  <meta name="theme-color" content="#120c11">
+  <title>Desafio Clientes Infinitos 2.0 | Lari Beauty</title>
+  <style>@font-face {
+  font-family: Bodoni;
+  src: url("assets/bodoni.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+:root {
+  --ink: #120c11;
+  --pink: #fa93ce;
+  --paper: #fff5f7;
+  --dust: #e8b6d2;
+  --plum: #48122f;
+  --gutter: clamp(20px, 5vw, 80px);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ink); color: var(--paper); font: 17px/1.52 Arial, sans-serif; }
+h1, h2, h3, p, blockquote, figure { margin: 0; }
+p + p { margin-top: .8em; }
+a { color: inherit; text-underline-offset: 4px; }
+button, summary { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.wrap { width: min(100%, 1360px); margin-inline: auto; padding-inline: var(--gutter); }
+.mast { border-bottom: 1px solid #593247; }
+.mast .wrap, footer .wrap { min-height: 68px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.mark { color: var(--pink); text-decoration: none; font: italic bold 28px/.96 Georgia, serif; letter-spacing: -.08em; }
+.mark small { color: var(--paper); display: block; font: bold 9px/1.5 Arial, sans-serif; letter-spacing: .43em; padding-left: 3px; text-transform: uppercase; }
+nav { display: flex; gap: 25px; align-items: center; font-size: 15px; }
+nav a { padding: 12px 0; }
+.hero { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); gap: clamp(24px,5vw,82px); align-items: center; padding-block: clamp(44px,6vw,85px); }
+.kicker { font: 700 13px/1.4 Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.hero .kicker { color: var(--dust); margin-bottom: 1.15rem; }
+h1, h2 { font-family: Bodoni, Georgia, serif; font-weight: 800; letter-spacing: -.052em; line-height: 1.01; text-wrap: balance; }
+h1 { font-size: clamp(48px,5.1vw,79px); }
+h1 em, h2 em { font: italic 1em/1.02 Georgia, serif; letter-spacing: -.055em; color: var(--pink); }
+h2 { font-size: clamp(38px,4.1vw,63px); }
+.lead { max-width: 48ch; font-size: clamp(17px,1.5vw,21px); margin-top: 1.25rem; }
+.buy { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 13px 23px; background: linear-gradient(175deg,#ffeff8,#ffbedf 26%,#ff8fc9 45%,#eb70ad 49%,#ffa5d3 61%,#ffc6e3 86%,#f691bf); border: 1px solid #ffc6e3; border-radius: 48px; box-shadow: inset 0 1px 1px white,0 2px 0 #8e315e; color: #310d20; text-decoration: none; font-weight: 700; line-height: 1.25; }
+.buy:hover { filter: brightness(1.05); }
+.buy span { font-size: 1.15em; }
+.offer-note { color: var(--dust); margin-top: 16px; font-size: 16px; font-weight: 700; }
+.hero .buy { margin-top: 12px; }
+.closing .buy { margin-top: 23px; }
+.terms { font-size: 14px; margin-top: 10px; color: #e8c7d9; }
+.portrait { position: relative; border: 1px solid #965773; transform: rotate(1.5deg); box-shadow: 7px 7px 0 #54233c; }
+.portrait img { display: block; width: 100%; height: clamp(320px,34vw,465px); object-fit: cover; object-position: 84% center; }
+.portrait figcaption { position: absolute; bottom: 13px; left: 14px; padding: .25em .7em; background: #140c13; color: var(--paper); border: 1px solid #cb96b4; font: italic 17px Georgia, serif; }
+.proof { background: #fee8f3; color: #321021; }
+.proof .wrap, .program .wrap, .closing .wrap { padding-block: clamp(40px,6vw,82px); }
+.proof-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 22px; }
+.proof-head h2 { max-width: 16ch; }
+.proof-head .kicker { margin-bottom: .65rem; }
+.controls { display: flex; gap: 10px; align-items: center; white-space: nowrap; font-size: 14px; }
+.controls button, .close { width: 44px; height: 44px; background: transparent; border: 1px solid currentColor; border-radius: 50%; color: inherit; font-size: 20px; }
+.controls button:disabled { opacity: .36; }
+.film { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-inline: contain; scrollbar-color: #954f75 transparent; padding: 0 0 9px; }
+.story { flex: 0 0 100%; min-width: 0; border-block: 1px solid #b9789a; scroll-snap-align: start; display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 6%; padding: clamp(20px,4vw,47px) 0; }
+blockquote { font: italic clamp(27px,3.6vw,52px)/1.13 Georgia, serif; text-wrap: balance; letter-spacing: -.025em; }
+.story h3 { font-size: 17px; margin-top: 15px; }
+.story p { margin: .35rem 0 0; max-width: 43ch; }
+.zoom { display: grid; gap: 7px; justify-items: center; border: 0; background: transparent; color: inherit; padding: 0; }
+.clip { width: min(100%, 365px); height: clamp(150px,18vw,224px); overflow: hidden; background: #eee; border: 1px solid #b68c9e; }
+.clip img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 22%; }
+.zoom small { text-decoration: underline; text-underline-offset: 3px; font-weight: bold; }
+.program { background: #20101c; }
+.program .wrap, .closing .wrap { display: grid; grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); gap: clamp(24px,6vw,95px); align-items: start; }
+.program .kicker { color: var(--pink); margin-bottom: .8rem; }
+.program .intro { max-width: 42ch; margin: 1rem 0; }
+.outcomes { padding-left: 1.15rem; max-width: 42ch; }
+.outcomes li { margin-block: .4rem; }
+.outcomes li::marker { color: var(--pink); }
+.lessons { list-style: none; counter-reset: index; padding: 0; margin: 0; border-top: 1px solid #956482; }
+.lessons li { counter-increment: index; border-bottom: 1px solid #71475f; }
+.lessons summary { list-style: none; display: grid; grid-template-columns: 2ch 1fr auto; gap: 13px; align-items: baseline; padding-block: 13px; font-weight: 700; }
+summary::-webkit-details-marker { display: none; }
+.lessons summary::before { content: counter(index, decimal-leading-zero); color: var(--pink); font: italic 16px Georgia, serif; }
+.lessons summary::after { content: "+"; font-weight: normal; font-size: 20px; }
+.lessons details[open] summary::after { content: "−"; }
+.lessons details p { margin: 0 20px 16px 32px; color: #f0d7e7; }
+.closing { background: #f4b4d6; color: #321021; }
+.closing h2 { max-width: 18ch; }
+.closing h3 { font: bold 19px/1.3 Arial, sans-serif; }
+.closing p { max-width: 45ch; }
+.faq { margin-top: 22px; }
+.faq p { margin-top: 8px; }
+.checkout { border-block: 2px solid #6f3654; padding-block: 20px; align-self: center; }
+.price { display: block; margin-block: 7px 2px; font: 800 clamp(52px,6vw,81px)/1.02 Bodoni, Georgia, serif; letter-spacing: -.06em; }
+.checkout .terms { color: #492038; }
+footer .wrap { color: #eed8e5; font-size: 14px; }
+dialog { padding: 0; border: 1px solid #87516e; width: min(92vw,650px); max-height: 91dvh; background: var(--ink); color: white; }
+dialog::backdrop { background: #120a11e6; }
+.dialog-bar { display: flex; align-items: center; justify-content: space-between; padding: 7px 13px; position: sticky; top: 0; background: var(--ink); }
+dialog img { display: block; width: 100%; height: auto; }
+@media(max-width:760px) {
+  .hero { grid-template-columns: 1fr; gap: 20px; padding-block: 28px 35px; }
+  .hero-copy { z-index: 1; }
+  h1 { font-size: clamp(42px,8vw,60px); }
+  .portrait { width: min(100%, 460px); justify-self: center; }
+  .portrait img { height: clamp(150px,39vw,220px); object-position: 70% 38%; }
+  .program .wrap, .closing .wrap { grid-template-columns: 1fr; }
+  .story { grid-template-columns: 1fr 1fr; gap: 20px; }
+}
+@media(max-width:520px) {
+  .mast .wrap, footer .wrap { min-height: 57px; }
+  nav { gap: 14px; font-size: 14px; }
+  .mark { font-size: 25px; }
+  .buy { width: 100%; }
+  .hero .kicker { margin-bottom: 12px; }
+  .hero .buy { margin-top: 10px; }
+  .lead { margin-top: 13px; }
+  .proof-head { flex-wrap: wrap; gap: 10px; }
+  .proof-head h2 { max-width: 22ch; }
+  .story { grid-template-columns: 1fr; gap: 17px; align-content: start; }
+  .clip { width: min(100%,340px); height: 175px; }
+  .terms { font-size: 13px; }
+  .controls button { width: 44px; height: 44px; }
+}
+@media(prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 </style>
-</head><body id="inicio">
-<header><div class="frame"><a class="brand" href="#inicio">Lari Beauty<span>Academy</span></a><nav aria-label="Menu"><a href="#aulas">Ver as aulas</a><a href="#depoimentos">Depoimentos</a></nav></div></header>
+</head>
+<body id="inicio">
+<header class="mast"><div class="wrap">
+  <a class="mark" href="#inicio">Lari Beauty<small>Academy</small></a>
+  <nav aria-label="Navegação"><a href="#depoimentos">Depoimentos</a><a href="#aulas">Aulas</a></nav>
+</div></header>
 <main>
-<section class="cover frame" aria-labelledby="titulo"><div class="spread"><div class="cover-copy"><h1 class="display" id="titulo"><span class="script">Desafio <i class="version">2.0</i></span><strong>Clientes</strong><strong>Infinitos</strong></h1></div><figure class="photo"><img src="assets/lari.jpg" width="960" height="480" fetchpriority="high" alt="Lari, de blazer branco, na capa do curso"><figcaption>com a Lari</figcaption></figure></div><div class="cover-foot"><p>Quando uma cliente procura um serviço de beleza perto dela, o que ela encontra sobre você? Vem montar comigo o perfil do seu negócio no Google.</p><a class="buy" href="https://pay.kiwify.com.br/61RAdac">Começar por R$&nbsp;27,99 <span aria-hidden="true">↗</span></a></div></section>
-<section class="syllabus" id="aulas" aria-labelledby="sumario"><div class="frame"><div><p class="label">7 aulas · 8 vídeos</p><h2 class="display" id="sumario">Seu perfil,<span class="script">aula por aula.</span></h2><p class="desc">Abra o perfil da sua empresa e acompanhe comigo, do primeiro cadastro à escolha das fotos do seu trabalho.</p></div><ol class="lessons">
+  <section class="wrap hero" aria-labelledby="titulo">
+    <div class="hero-copy">
+      <p class="kicker">Desafio Clientes Infinitos 2.0</p>
+      <h1 id="titulo">Quem procura seu serviço no Google <em>encontra você?</em></h1>
+      <p class="lead">Amiga, pensa na cliente que digita “extensão de cílios perto de mim”. Ela pode morar a duas ruas do seu espaço e ainda nem saber seu nome.</p>
+      <p class="lead">Vem montar comigo seu Perfil da Empresa no Google. Eu te mostro onde colocar as informações do seu atendimento e como escolher as fotos que apresentam seu trabalho.</p>
+      <p class="offer-note">O perfil no Google é grátis. São R$&nbsp;27,99 pelas aulas comigo.</p>
+      <a class="buy" href="https://pay.kiwify.com.br/61RAdac">Quero montar meu perfil com a Lari <span aria-hidden="true">↗</span></a>
+      <p class="terms">Pagamento único · 7 aulas em 8 vídeos</p>
+    </div>
+    <figure class="portrait"><img src="assets/lari.jpg" fetchpriority="high" width="960" height="480" alt="Lari, de blazer branco, na capa do Desafio"><figcaption>Com a Lari</figcaption></figure>
+  </section>
+  <section class="proof" id="depoimentos" aria-labelledby="provas"><div class="wrap">
+    <div class="proof-head"><div><p class="kicker">Relatos das alunas</p><h2 id="provas">Do Google para o atendimento.</h2></div>
+      <div class="controls"><button type="button" aria-label="Depoimento anterior" disabled>←</button><output aria-live="polite">1 de 2</output><button type="button" aria-label="Próximo depoimento">→</button></div>
+    </div>
+    <div class="film" tabindex="0" role="region" aria-label="Depoimentos de Michelle e Tácia">
+      <article class="story"><div><blockquote>“Cliente entrou em contato e já garantiu o horário dela”</blockquote><h3>Michelle</h3><p>Foi assim que ela contou no grupo sobre a primeira cliente que chegou pelo perfil no Google.</p></div>
+        <button type="button" class="zoom" aria-label="Ampliar conversa da Michelle"><span class="clip"><img src="assets/IMG_6552.png" loading="lazy" alt="Mensagem da Michelle no grupo de apoio"></span><small>Ver a mensagem original</small></button>
+      </article>
+      <article class="story"><div><blockquote>“Hoje atendi minha primeira cliente que veio através do Google”</blockquote><h3>Tácia Ribeiro, maquiadora</h3><p>A Tácia compartilhou a novidade no grupo depois do atendimento.</p></div>
+        <button type="button" class="zoom" aria-label="Ampliar conversa da Tácia"><span class="clip"><img src="assets/IMG_6551.png" loading="lazy" alt="Mensagem da Tácia no grupo de apoio"></span><small>Ver a mensagem original</small></button>
+      </article>
+    </div>
+  </div></section>
+  <section class="program" id="aulas" aria-labelledby="programa"><div class="wrap">
+    <div><p class="kicker">Por dentro do Desafio</p>
+      <h2 id="programa">Abra seu perfil. <em>Vamos fazer juntas.</em></h2>
+      <p class="intro">Você acompanha a aula e aplica no perfil do seu negócio. A gente começa pelo cadastro e chega até a hora de olhar tudo pelos olhos de quem vai marcar com você.</p>
+      <ul class="outcomes"><li>Preencha os dados de onde e como você atende.</li><li>Escolha fotos que mostrem o seu serviço de perto.</li><li>Revise o que uma cliente vai encontrar ao abrir o perfil.</li></ul>
+    </div>
+    <ol class="lessons">
 <li><details open><summary>Google Meu Negócio</summary><p>Conheça a ferramenta gratuita que ajuda clientes da sua região a encontrar seu atendimento.</p></details></li>
-<li><details><summary>Cadastro e configuração</summary><p>Comece o cadastro da sua empresa no Google.</p></details></li>
+<li><details><summary>Cadastro e configuração</summary><p>Comece pelo nome e pelas informações do seu negócio.</p></details></li>
 <li><details><summary>Criação do perfil</summary><p>Monte o perfil que apresenta seu negócio a quem pesquisa por ele.</p></details></li>
-<li><details><summary>Otimização na prática</summary><p>Acompanhe as duas partes desta aula para ajustar o perfil pensando na sua cliente.</p></details></li>
+<li><details><summary>Otimização na prática</summary><p>Ajuste seu perfil comigo em dois vídeos, pensando em quem chegou pela busca.</p></details></li>
 <li><details><summary>Fotos do seu trabalho</summary><p>Escolha as imagens que mostram seu serviço a quem ainda não te conhece.</p></details></li>
 <li><details><summary>Detalhes finais</summary><p>Revise as informações que você cadastrou.</p></details></li>
-<li><details><summary>Seu perfil pronto</summary><p>Confira como ficou a apresentação do seu negócio no Google.</p></details></li>
-</ol></div></section>
-<section class="voices" id="depoimentos" aria-labelledby="depo"><div class="frame"><div class="voices-head"><h2 class="display" id="depo">Depoimentos<span class="script">das alunas dentro do grupo de apoio</span></h2><div class="controls"><button aria-label="Depoimento anterior" disabled>←</button><output aria-live="polite">1 de 2</output><button aria-label="Próximo depoimento">→</button></div></div>
-<div class="film" tabindex="0" role="region" aria-label="Conversas das alunas">
-<article class="story"><div><h3>Tácia</h3><p>O relato da primeira cliente que veio pelo Google.</p></div><button class="zoom" type="button" aria-label="Ampliar o print da Tácia"><img loading="lazy" width="1179" height="2556" src="assets/IMG_6551.png" alt="Mensagem original da Tácia no grupo de apoio"><span>Ampliar conversa</span></button></article>
-<article class="story"><div><h3>Michelle</h3><p>Uma busca no Google que virou agendamento.</p></div><button class="zoom" type="button" aria-label="Ampliar o print da Michelle"><img loading="lazy" width="1179" height="2556" src="assets/IMG_6552.png" alt="Mensagem original da Michelle no grupo de apoio"><span>Ampliar conversa</span></button></article></div></div></section>
-<section class="offer" aria-labelledby="oferta"><div class="frame"><div><p class="label">Desafio Clientes Infinitos 2.0</p><h2 class="display" id="oferta">Comece pelo<span class="script">seu perfil.</span></h2></div><div class="offerbox"><p>Curso online na Beauty Academy</p><strong>R$ 27,99</strong><p>Pagamento único · 7 aulas em 8 vídeos</p><a class="buy" href="https://pay.kiwify.com.br/61RAdac">Comprar pela Kiwify <span aria-hidden="true">↗</span></a></div></div></section>
-</main><footer><div class="frame">Lari Beauty · Beauty Academy<a href="#inicio">Voltar ao início ↑</a></div></footer>
-<dialog aria-labelledby="dialog-title"><header><span id="dialog-title"></span><button class="close" aria-label="Fechar conversa">×</button></header><img class="enlarged" alt=""></dialog>
+<li><details><summary>Seu perfil pronto</summary><p>Confira como ficaram as informações e as fotos do seu espaço.</p></details></li>
+</ol>
+  </div></section>
+  <section class="closing" id="inscricao" aria-labelledby="inscricao-titulo"><div class="wrap">
+    <div><h2 id="inscricao-titulo">“Lari, começo mesmo do zero?”</h2>
+      <div class="faq"><p>Começa, sim. Na primeira aula eu te apresento a ferramenta. Depois você abre o seu cadastro e acompanha comigo, até a hora de revisar as informações e as fotos do seu espaço.</p></div>
+      <div class="faq"><h3>Já comecei meu cadastro. Serve pra mim?</h3><p>Serve. Vá direto às aulas de otimização, fotos e revisão para trabalhar no perfil que você já tem.</p></div>
+    </div>
+    <div class="checkout"><p class="kicker">Desafio Clientes Infinitos 2.0</p><strong class="price">R$ 27,99</strong><p>Pagamento único · Curso online na Beauty Academy</p>
+      <a class="buy" href="https://pay.kiwify.com.br/61RAdac">Quero montar meu perfil com a Lari <span aria-hidden="true">↗</span></a>
+      <p class="terms">Inscrição pela Kiwify · 7 aulas em 8 vídeos</p>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">Lari Beauty Academy<a href="#inicio">Voltar ao início ↑</a></div></footer>
+<dialog aria-labelledby="dialog-title"><div class="dialog-bar"><span id="dialog-title">Depoimento da aluna</span><button type="button" class="close" aria-label="Fechar conversa">×</button></div><img alt="" class="enlarged"></dialog>
 <script>
 const film=document.querySelector('.film');
 const slides=[...film.querySelectorAll('.story')];
@@ -57,3 +201,4 @@ const dialog=document.querySelector('dialog'),large=dialog.querySelector('img');
 document.querySelectorAll('.zoom').forEach(button=>button.addEventListener('click',()=>{const img=button.querySelector('img');large.src=img.currentSrc;large.alt=img.alt;dialog.querySelector('#dialog-title').textContent=img.alt;dialog.showModal();dialog.scrollTop=0}));
 dialog.querySelector('.close').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});update();
 </script></body></html>
+
