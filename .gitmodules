@@ -1,0 +1,12 @@
+[submodule ".agents/sources/taste-skill"]
+	path = .agents/sources/taste-skill
+	url = https://github.com/Leonxlnx/taste-skill.git
+[submodule ".agents/sources/no-slop-ui"]
+	path = .agents/sources/no-slop-ui
+	url = https://github.com/LeoStehlik/no-slop-ui.git
+[submodule ".agents/sources/design-taste"]
+	path = .agents/sources/design-taste
+	url = https://github.com/madebymustafa/design-taste.git
+[submodule ".agents/sources/avoid-ai-design"]
+	path = .agents/sources/avoid-ai-design
+	url = https://github.com/funboy322/avoid-ai-design.git
