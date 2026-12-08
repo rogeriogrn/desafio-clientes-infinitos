@@ -45,7 +45,9 @@ h2 { font-size: clamp(38px,4.1vw,63px); }
 .buy { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 13px 23px; background: linear-gradient(175deg,#ffeff8,#ffbedf 26%,#ff8fc9 45%,#eb70ad 49%,#ffa5d3 61%,#ffc6e3 86%,#f691bf); border: 1px solid #ffc6e3; border-radius: 48px; box-shadow: inset 0 1px 1px white,0 2px 0 #8e315e; color: #310d20; text-decoration: none; font-weight: 700; line-height: 1.25; }
 .buy:hover { filter: brightness(1.05); }
 .buy span { font-size: 1.15em; }
-.hero .buy, .closing .buy { margin-top: 23px; }
+.offer-note { color: var(--dust); margin-top: 16px; font-size: 16px; font-weight: 700; }
+.hero .buy { margin-top: 12px; }
+.closing .buy { margin-top: 23px; }
 .terms { font-size: 14px; margin-top: 10px; color: #e8c7d9; }
 .portrait { position: relative; border: 1px solid #965773; transform: rotate(1.5deg); box-shadow: 7px 7px 0 #54233c; }
 .portrait img { display: block; width: 100%; height: clamp(320px,34vw,465px); object-fit: cover; object-position: 84% center; }
@@ -111,7 +113,7 @@ dialog img { display: block; width: 100%; height: auto; }
   .mark { font-size: 25px; }
   .buy { width: 100%; }
   .hero .kicker { margin-bottom: 12px; }
-  .hero .buy { margin-top: 17px; }
+  .hero .buy { margin-top: 10px; }
   .lead { margin-top: 13px; }
   .proof-head { flex-wrap: wrap; gap: 10px; }
   .proof-head h2 { max-width: 22ch; }
@@ -132,10 +134,12 @@ dialog img { display: block; width: 100%; height: auto; }
   <section class="wrap hero" aria-labelledby="titulo">
     <div class="hero-copy">
       <p class="kicker">Desafio Clientes Infinitos 2.0</p>
-      <h1 id="titulo">Ela procura seu serviço no Google. <em>Encontra você?</em></h1>
-      <p class="lead">Pensa na cliente que digita “extensão de cílios perto de mim”. Ela sabe o que quer fazer. Só falta conhecer o seu trabalho.</p>
-      <p class="lead">Vem montar comigo o perfil do seu espaço no Google, com as informações do seu atendimento e as fotos que você mostraria a essa cliente.</p>
-      <a class="buy" href="https://pay.kiwify.com.br/61RAdac">Quero montar meu perfil por R$&nbsp;27,99 <span aria-hidden="true">↗</span></a>
+      <h1 id="titulo">Quem procura seu serviço no Google <em>encontra você?</em></h1>
+      <p class="lead">Amiga, pensa na cliente que digita “extensão de cílios perto de mim”. Ela pode morar a duas ruas do seu espaço e ainda nem saber seu nome.</p>
+      <p class="lead">Vem montar comigo seu Perfil da Empresa no Google. Eu te mostro onde colocar as informações do seu atendimento e como escolher as fotos que apresentam seu trabalho.</p>
+      <p class="offer-note">O perfil no Google é grátis. São R      <a class="buy" href="https://pay.kiwify.com.br/61RAdac">Quero montar meu perfil com a Lari <span aria-hidden="true">↗</span></a>
+      <p class="terms">Pagamento único · 7 aulas em 8 vídeos</p>nbsp;27,99 pelas aulas comigo.</p>
+      <a class="buy" href="https://pay.kiwify.com.br/61RAdac">Quero montar meu perfil com a Lari <span aria-hidden="true">↗</span></a>
       <p class="terms">Pagamento único · 7 aulas em 8 vídeos</p>
     </div>
     <figure class="portrait"><img src="assets/lari.jpg" fetchpriority="high" width="960" height="480" alt="Lari, de blazer branco, na capa do Desafio"><figcaption>Com a Lari</figcaption></figure>
@@ -170,8 +174,8 @@ dialog img { display: block; width: 100%; height: auto; }
 </ol>
   </div></section>
   <section class="closing" id="inscricao" aria-labelledby="inscricao-titulo"><div class="wrap">
-    <div><h2 id="inscricao-titulo">“Mas o perfil no Google é grátis, Lari?”</h2>
-      <div class="faq"><p>É sim, amiga. Você pode criar o seu de graça. Os R$&nbsp;27,99 são pelas aulas em que eu te mostro o que preencher, quais fotos escolher e o que revisar. Você assiste com o seu perfil aberto e faz junto comigo.</p></div>
+    <div><h2 id="inscricao-titulo">“Lari, começo mesmo do zero?”</h2>
+      <div class="faq"><p>Começa, sim. Na primeira aula eu te apresento a ferramenta. Depois você abre o seu cadastro e acompanha comigo, até a hora de revisar as informações e as fotos do seu espaço.</p></div>
       <div class="faq"><h3>Já comecei meu cadastro. Serve pra mim?</h3><p>Serve. Vá direto às aulas de otimização, fotos e revisão para trabalhar no perfil que você já tem.</p></div>
     </div>
     <div class="checkout"><p class="kicker">Desafio Clientes Infinitos 2.0</p><strong class="price">R$ 27,99</strong><p>Pagamento único · Curso online na Beauty Academy</p>
